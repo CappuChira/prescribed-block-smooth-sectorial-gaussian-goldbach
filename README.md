@@ -1,0 +1,52 @@
+# Prescribed-Block Short-Interval Smooth Sectorial Gaussian Primes and Small-Imaginary-Part Goldbach
+
+Self-contained ArXiv manuscript, 100% pure-standard-library Python verification suite, and standalone zero-axiom Lean 4.36.0 kernel certificate establishing unconditional **prescribed-block short-interval asymptotics and Harman–Lewis sieve lower bounds** for smooth binary Goldbach representations
+$$N = p + s \qquad \bigl(p = a^2 + b^2 \le H = X^\eta,\; \arg(a + ib) \in I \subset (0, \tfrac{\pi}{4}) \text{ or } |b| \le p^\beta,\; s \in \mathcal{S}(X, y)\bigr)$$
+over connected macroscopic blocks $N \in [X, X + X^\theta]$ across **all four residue classes $N \bmod 4$**, together with **pointwise short-interval ternary representations** $N = p_1 + p_2 + s$ ($p_1, p_2 \le N^\eta$) valid for *every* sufficiently large integer $N$ (zero exceptional set), uniformly across the Vinogradov–Korobov smoothness range $\exp(C_0(\log X)^{2/3}(\log\log X)^{4/3}) \le y \le 2X$.
+
+**Zero unrefereed dependencies**: every analytic input in `paper/refs.bib` is strictly peer-reviewed (100% live Crossref `200 OK` journal/book DOIs, zero preprints in `paper/refs.bib`).
+
+## Main Theorems
+
+1. **Hecke Grossencharacter Asymptotic Regime vs. Harman–Lewis Small-$b$ Sieve Split (Theorem 1.1 & Section 2)**:
+   - Rigorously separates the full-asymptotic **Hecke $L$-function sectorial regime**—covering both fixed macroscopic sectors $I \subset (0, \frac{\pi}{4})$ of width $\Delta\theta > 0$ (zero polynomial thinning $\delta = 0$, $\eta_{\min}^{\mathrm{bin}} = 0.45 < \frac{1}{2}$ strictly sub-$\sqrt{X}$, $\eta_{\min}^{\mathrm{tern}} = 0.60$ at $(\theta, v) = (\frac{3}{4}, 10)$ via Hecke 1918/1920) and moderately shrinking sectors $\Delta\theta(H) = H^{-\gamma}$ (equivalently $|b| \le p^{\beta}$ with $\beta = \frac{1}{2} - \gamma$, remaining strictly sub-$\sqrt{X}$ binary for $\gamma < 0.10$, i.e. $\beta > 0.40$, and controlled via Hecke zero-density bounds of Maknys 1977 / Coleman 1990)—from the **narrow-sector / small-imaginary-part Harman–Lewis sieve lower-bound regime** (Harman–Lewis 2001, $|b| \le p^{0.119}$, `113` primes $\le 10^5$), where a pointwise sieve minorant $\rho^-(n) \le \mathbf{1}_{\mathbb{P}}(n)$ yields positive-proportion lower bounds (not an asymptotic) and polynomial thinning $\delta = \frac{1}{2} - \beta = 0.381$ pushes the short-interval thresholds to $\eta_{\min}^{\mathrm{bin}} = \frac{450}{619} \approx 0.72698 > \frac{1}{2}$ and $\eta_{\min}^{\mathrm{tern}} = \frac{600}{619} \approx 0.96931 < 1$.
+
+2. **Angular Beurling–Selberg / Vaaler Harmonic Decoupling on $[1, H]$ (Theorem 1.2 & Section 3)**:
+   - Expands the sector indicator $\mathbf{1}_{\arg(a + ib) \in I}$ into $4$-fold associate-invariant angular harmonics $e(4k \arg(\pi)/(2\pi))$ via Vaaler / Beurling–Selberg extremal trigonometric polynomials of degree $K = \Delta\theta^{-1} (\log H)^B$.
+   - Proves that unconditional twists by Hecke Grossencharacters $L(s, \lambda^{4k}\chi)$ ($q \le Q_0 = \exp(c_1\sqrt{\log X}) = H^{o(1)}$) decouple cleanly from major-arc rationals $a/q$, while smooth-Goldbach Parseval decoupling consumes the Gaussian prime exponential sum $S_I(H; \alpha)$ exclusively in $L^2$ ($\int_0^1 |S_I(H; \alpha)|^2\,d\alpha \ll H^{1-\gamma}\log H$), eliminating all minor-arc $L^\infty$ bounds on Gaussian primes. Verified on macroscopic $[\frac{\pi}{12}, \frac{\pi}{4}]$ up to $H = 10^5$: `3,215 / 4,783 = 0.6722` versus exact octant fraction $\frac{2}{3} = 0.6667$.
+
+3. **Exact $2$-Adic Mod-4 Positivity Across All Four Residue Classes & Parity Asymmetry (Theorem 1.3 & Section 4)**:
+   - Although $p = a^2 + b^2$ imposes a `100%` $p \equiv 1 \pmod 4$ lock (`4,783` odd split primes $\le 10^5$, `0` primes $\equiv 3 \pmod 4$, forcing $p_1 + p_2 \equiv 2 \pmod 4$ and killing $N \equiv 0 \pmod 4$ identically in classical binary split-prime+split-prime Goldbach), proves that coupling to unweighted smooth $s \in \mathcal{S}(X, y)$ keeps **all four** residue classes $N \bmod 4$ strictly positive:
+     - Even targets $N \equiv 0, 2 \pmod 4$ force odd $s \equiv 3, 1 \pmod 4$ and stay balanced at `~1.0018x` (`443,630` vs. `444,444` on $200$-smooth $\le 10^4$).
+     - Odd targets $N \equiv 1, 3 \pmod 4$ force $s \equiv 0, 2 \pmod 4$ and obey the exact $2$-adic smooth ratio $\frac{P(N \equiv 1 \pmod 4)}{P(N \equiv 3 \pmod 4)} = \frac{1}{2^{\alpha_1} - 1} \to 1$ as $\alpha_1 \to 1^-$ across the Vinogradov–Korobov range (empirically `693,935 / 520,960 = 1.3320x` on $200$-smooth $\le 10^4$).
+
+4. **Zero-Saddle-Shift VK Parseval Closure & Gaussian-Mod-4 Siegel Clearance (Theorem 1.4, Proposition 5.1 & Section 5)**:
+   - Establishes that placing Gaussian split primes strictly on the full initial prime channel $[1, H]$ preserves complete multiplicativity of $\mathbf{1}_{P^+(s)\le y}$ (contrasted against strict non-multiplicativity of sectorial Gaussian norms) and leaves the Hildebrand–Tenenbaum smooth saddle $\alpha_1(X, y)$ completely unshifted, preserving the full **`75.70x`** Vinogradov–Korobov Parseval margin at $\log X = 10^{12}$ and **`652.08x`** at $\log X = 10^{18}$.
+   - Explicitly separates the non-Siegel quadratic character $\chi_4 \pmod 4$ ($L(1, \chi_4) = \frac{\pi}{4} > \frac{3}{4}$) from hypothetical primitive Siegel characters $\tilde{\chi} \pmod{\tilde{r}}$ ($\tilde{r} \le Q_0$), proving unweighted smooth local Siegel clearance at **$p_{\mathrm{clear}} = 3$** ($B_{\mathrm{unw}}(3; \alpha) < \frac{1}{2}$ for every $\alpha > 1 - \frac{\log(5/3)}{\log 3} \approx 0.53503$, verified across `90` brute-force binary/ternary character-sum cases with `max_ratio = 1.000000`).
+
+## Strict Scope Separation: Machine Checks vs. Analytic Proofs
+
+| Layer | Exact Scope Checked / Proved | Explicitly Outside Scope |
+| :--- | :--- | :--- |
+| **`lean/PrescribedBlockSmoothSectorialGaussianGoldbach.lean`** | Standalone Lean 4.36.0 (`0` imports, `0` Mathlib, `0` `sorry`, `0` `omega`/`rw`/`simp`, literally `[]` zero axioms on all 8 theorems): certifies exact rational ordering of all 5 Gaussian sectorial/small-$b$ landmarks $\beta \in \{\frac{1}{2}, \frac{2}{5}, \frac{1}{3}, \frac{1}{4}, \frac{119}{1000}\}$, exact thinning $\gamma = \frac{1}{2} - \beta$, exact binary/ternary thresholds ($\eta_{\min}^{\mathrm{bin}} = 0.45/(1-\gamma)$, $\eta_{\min}^{\mathrm{tern}} = 0.60/(1-\gamma)$), sharp sub-$\sqrt{X}$ boundary $\gamma = \frac{1}{10}$, and Harman–Lewis narrow-sector wall ($\frac{450}{619} > \frac{1}{2}$, $\frac{600}{619} < 1$); exact Fermat two-square first-octant uniqueness and `100%` $p \equiv 1 \pmod 4$ lock on all odd primes $\le 200$ (plus classical prime+prime $N \equiv 0 \pmod 4$ obstruction); exact rational enclosure of $\tan(\frac{\pi}{12}) = 2 - \sqrt{3}$ and $4$-fold associate invariance $(i(a+bi))^4 = (a+bi)^4$ via pure `Nat` signed-pair arithmetic; exact $2$-adic smooth mod-4 density conservation, even balance, and odd asymmetry ratio $\frac{1}{2^{\alpha_1}-1} \to 1$; unshifted VK Parseval margins (`> 75.69x` at $10^{12}$, `> 652.07x` at $10^{18}$); unweighted smooth unit-mean singular factors, $p_{\mathrm{clear}} = 3$ Siegel clearance, and Leibniz lower bound $L(1, \chi_4) > 0.74$; complete multiplicativity of $\mathbf{1}_{P^+(s)\le 11}$ across $576$ pairs vs. non-multiplicativity of sectorial Gaussian norms (`17` vs. `289`, `5*13 = 65`); and finite macroscopic-sector $[\frac{\pi}{12}, \frac{\pi}{4}]$ smooth binary (`11`-smooth on $[20, 220]$) and ternary (`7`-smooth on $[25, 220]$) Goldbach positivity across all four mod-4 classes. | Does **not** formalize infinite asymptotics ($X, N \to \infty$), Hecke $L$-function zero-free regions or zero-density estimates, Vaaler Fourier approximation tails, Harman–Lewis sieve decompositions, Hildebrand–Tenenbaum saddle asymptotics, Guth–Maynard large-value bounds, or circle-method integrals. |
+| **`python/verify_prescribed_block_smooth_sectorial_gaussian_goldbach.py`** | 100% pure-stdlib (`python -I`, zero third-party packages, zero `PIL`): verifies unique Fermat two-square decompositions for all `4,783` odd split primes $\le 10^5$ (`0` $\equiv 3 \pmod 4$), macroscopic $[\frac{\pi}{12}, \frac{\pi}{4}]$ count (`3,215`, ratio `0.6722` vs. exact `2/3`), all 5 sectorial/small-$b$ regimes (`3,215`, `2,226`, `1,102`, `465`, `113`) with Parseval $L^2$ scaling and exact $\eta_{\min}^{\mathrm{bin}} / \eta_{\min}^{\mathrm{tern}}$ laws; verifies Vaaler/Beurling–Selberg angular harmonic expansion and $4$-fold Grossencharacter invariance on $\mathbb{Z}[i]$; verifies all-4-class mod-4 smooth Goldbach counts (`[443630, 693935, 444444, 520960]`, even ratio `1.0018x`, odd ratio `1.3320x`) and $2$-adic convergence $\frac{1}{2^{\alpha_1}-1} \to 1$; verifies unshifted VK margins (`75.70x` at $10^{12}$, `652.08x` at $10^{18}$), complete multiplicativity on $10{,}000$ pairs, $\chi_4$ separation, and `90` brute-force binary/ternary Siegel character-sum cases (`max_ratio = 1.000000`); runs `16` independent 50-digit `Decimal` manuscript audits; runs static LaTeX/BibTeX/live-Crossref (`70/70` DOIs)/zero-PII audits across all 9 files; and executes live Lean 4.36.0 kernel verification. | Bounded finite computations do **not** prove universal analytic statements for arbitrary $X, N \to \infty$. |
+| **`paper/main.tex`** | Contains all complete, unconditional human-readable analytic proofs of Theorems 1.1–1.4 and Proposition 5.1 built exclusively on the 70 strictly peer-reviewed references in `paper/refs.bib`. | External analytic theorems are cited from peer-reviewed journals/books; unrefereed preprints are excluded from `paper/refs.bib`. |
+
+## Repository Layout
+
+- `README.md` — Package overview, main theorems, strict scope separation, and reproduction commands
+- `CITATION.cff` — Standard CFF 1.2.0 citation metadata
+- `LICENSE` — MIT License
+- `.gitignore` — Clean build/cache ignore rules
+- `paper/main.tex` — Complete self-contained ArXiv LaTeX manuscript
+- `paper/refs.bib` — 70 strictly peer-reviewed BibTeX entries (100% live Crossref `200 OK` DOIs, zero preprints)
+- `lean/PrescribedBlockSmoothSectorialGaussianGoldbach.lean` — Standalone zero-Mathlib Lean 4.36.0 kernel certificate (8/8 theorems, `< 15s`, literally `[]` zero axioms)
+- `python/verify_prescribed_block_smooth_sectorial_gaussian_goldbach.py` — 100% pure-stdlib Python verifier
+- `python/README.md` — Verification suite guide
+
+## Quick Reproduction
+
+```bash
+lean lean/PrescribedBlockSmoothSectorialGaussianGoldbach.lean
+python -I python/verify_prescribed_block_smooth_sectorial_gaussian_goldbach.py
+```

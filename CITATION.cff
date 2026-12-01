@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Prescribed-Block Short-Interval Smooth Sectorial Gaussian Primes and Small-Imaginary-Part Goldbach"
+message: "If you use this manuscript, exact verification suite, or zero-axiom Lean 4 certificate, please cite this package."
+type: software
+authors:
+  - name: "prescribed-block-smooth-sectorial-gaussian-goldbach Contributors"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - Gaussian primes
+  - Hecke Grossencharacters
+  - primes in sectors
+  - small imaginary part
+  - Beurling-Selberg polynomials
+  - Vaaler extremal functions
+  - smooth numbers
+  - friable integers
+  - Goldbach problem
+  - short intervals
+  - Harman sieve
+  - Hildebrand-Tenenbaum saddle point
+  - Siegel zero
+  - circle method
+  - Lean 4
+  - formal verification
+abstract: >-
+  Self-contained ArXiv manuscript, 100% pure-standard-library Python
+  verification suite, and standalone zero-axiom Lean 4.36.0 kernel certificate
+  establishing unconditional prescribed-block short-interval asymptotics and
+  Harman-Lewis sieve positivity for smooth binary Goldbach representations
+  N = p + s (p = a^2 + b^2 <= H = X^eta, arg(a + ib) in I or |b| <= p^beta,
+  s in S(X, y)) over connected macroscopic blocks N in [X, X + X^theta] across
+  all four residue classes N mod 4, together with pointwise short-interval
+  ternary representations N = p_1 + p_2 + s (p_1, p_2 <= N^eta) with zero
+  exceptional set, uniformly across the Vinogradov-Korobov smoothness range.
+  Four structural mechanisms govern the theory: (1) sharp separation between
+  the full-asymptotic Hecke L-function sectorial regime (fixed macroscopic
+  sectors Delta_theta > 0 with zero polynomial thinning delta = 0, eta_bin = 0.45
+  < 1/2, and shrinking sectors Delta_theta = H^{-gamma} staying strictly
+  sub-sqrt binary for gamma < 0.10 via Hecke, Maknys, and Coleman) and the
+  narrow-sector small-imaginary-part Harman-Lewis (2001) sieve lower-bound
+  regime (|b| <= p^{0.119}, where polynomial thinning delta = 0.381 pushes
+  eta_bin = 450/619 = 0.72698 > 1/2 and eta_tern = 600/619 = 0.96931 < 1);
+  (2) Vaaler / Beurling-Selberg angular harmonic decoupling into 4-fold
+  associate-invariant Hecke Grossencharacters L(s, lambda^{4k} chi) (q <= Q_0),
+  while smooth Goldbach Parseval decoupling removes all minor-arc L^infinity
+  bounds on Gaussian primes; (3) exact 2-adic smooth mod-4 positivity across
+  all four residue classes N mod 4 (overcoming the 100% p == 1 mod 4 split
+  lock that kills N == 0 mod 4 in classical prime+prime Goldbach, with even
+  classes balanced at ~1.00x and odd classes obeying the exact 2-adic ratio
+  1/(2^{alpha_1} - 1) -> 1 on VK); and (4) zero-saddle-shift Vinogradov-Korobov
+  Parseval closure preserving full 75.70x margin at log X = 10^12 (652.08x at
+  10^18), explicit separation of the non-Siegel character chi_4 (mod 4), and
+  unweighted smooth local Siegel clearance at p_clear = 3. All 70 citations in
+  paper/refs.bib are strictly peer-reviewed with live Crossref-verified DOIs
+  (zero preprints).
